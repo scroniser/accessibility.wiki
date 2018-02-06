@@ -10,6 +10,6 @@ Director: <span aria-label="Mister">Mr</span> Smith
 Points to note:
 * `abbr` is not a focusable element whereas `span` is focusable.
 * Consider these alternatives to `abbr`:
-- Providing the expansion or explanation of an abbreviation
-- Providing the first use of an abbreviation immediately before or after the expanded form
-- Linking to definitions
+  * Providing the expansion or explanation of an abbreviation
+  * Providing the first use of an abbreviation immediately before or after the expanded form
+  * Linking to definitions
