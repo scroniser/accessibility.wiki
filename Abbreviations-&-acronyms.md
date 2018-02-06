@@ -13,3 +13,5 @@ Points to note:
   * Providing the expansion or explanation of an abbreviation
   * Providing the first use of an abbreviation immediately before or after the expanded form
   * Linking to definitions
+
+[Source](https://stackoverflow.com/questions/32888344/abbr-element-aria-label-or-title-attribute)
