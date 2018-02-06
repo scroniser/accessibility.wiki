@@ -1,7 +1,8 @@
-## Ensure the main modal container div contains the following ARIA attributes: 
+Ensure the main modal container div contains the following ARIA attributes: 
+- `role`
+- `labelledby`
 
 ```HTML
-role='display'
-labelledby='modalTitleId'
+<div id="mainModal" role="display" labelledby="modalTitleId">
 ```
 
