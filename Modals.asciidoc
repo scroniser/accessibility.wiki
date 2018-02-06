@@ -1,3 +1,7 @@
-# Ensure the main modal container div contains the following ARIA attributes: 
-- @role="display"@
-- @labelledby="modalTitleId"
+## Ensure the main modal container div contains the following ARIA attributes: 
+@role="display"@
+@labelledby="modalTitleId"
+
+* test text
+
+- test text
