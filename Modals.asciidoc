@@ -1,4 +1,5 @@
 ## Ensure the main modal container div contains the following ARIA attributes: 
-@role="display"
-labelledby="modalTitleId"@
+
+@role='display'@
+@labelledby='modalTitleId'@
 
