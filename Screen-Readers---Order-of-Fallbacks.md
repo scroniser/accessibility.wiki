@@ -9,4 +9,4 @@ Order of Fallbacks - assistive technology looks for the associated text using th
 * placeholder (for an input element)
 * recursive calls to children
 
-"Source":https://stackoverflow.com/questions/32888344/abbr-element-aria-label-or-title-attribute
+[Source](https://stackoverflow.com/questions/32888344/abbr-element-aria-label-or-title-attribute)
